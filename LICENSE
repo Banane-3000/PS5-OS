@@ -1,0 +1,54 @@
+PS5-OS is licensed under the Creative Commons Attribution-NonCommercial-
+ShareAlike 4.0 International License (CC BY-NC-SA 4.0).
+
+You may copy, redistribute, remix, transform and build upon this material for
+non-commercial purposes, provided that you give appropriate credit, indicate if
+changes were made, and distribute your contributions under the same license.
+
+Full legal text: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+Summary:         https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Origin and credits
+------------------
+PS5-OS is based on work by derim00, licensed under CC BY-NC-SA 4.0. The
+Attribution condition requires this credit, and the ShareAlike condition
+requires derivatives to be distributed under the same license, so PS5-OS keeps
+CC BY-NC-SA 4.0 (it cannot be changed to another license, and it must not be
+sold). It reuses that work's drawing engine (apps/home/win/gfx.cpp), installer
+and build scripts.
+Changes made for PS5-OS: the home screen (apps/home/win/shell.cpp: start-up
+screen, profile choice, ribbon, hubs and widgets, hidden games), the
+installer page, the build scripts and the documentation. Copyright of these
+changes belongs to the PS5-OS author(s).
+
+NumWorks
+--------
+This repository does not contain NumWorks Epsilon. The patch
+(patches/ps5-os-epsilon.patch) applies to NumWorks' own source code, which each
+user downloads from https://github.com/numworks/epsilon. Epsilon is copyright
+NumWorks, all rights reserved, and is not covered by this license. NumWorks is
+a registered trademark of NumWorks.
+
+Sony and trademarks
+-------------------
+PS5-OS is an unofficial fan project, not affiliated with or endorsed by Sony
+Interactive Entertainment, Sony or NumWorks. PlayStation, PS5, DualSense and the
+PlayStation logo and symbols are trademarks of Sony Interactive Entertainment
+Inc. The look of the menu, the icons, the widgets and the wallpapers are
+original drawings made for this project. The PlayStation logo and the "PS5"
+lettering on the start-up screen (small bitmaps in apps/home/win/shell.cpp)
+come from images supplied by the project author, who states that he has
+Sony's permission for this personal project; they are NOT covered by the
+CC BY-NC-SA license and remain the property of Sony Interactive Entertainment.
+Remove them, or make sure you may redistribute them, before publishing this
+repository or the compiled firmware.
+
+The three profile pictures (spider-hero, "VI" logo art, blue character with a
+controller) are small bitmaps made from images supplied by the project author;
+they belong to their respective owners and are NOT covered by the license either.
+
+The DualSense picture used as wallpaper (a 160x104, 16-colour bitmap in
+apps/home/win/shell.cpp) comes from a product photo. It is NOT covered by the
+CC BY-NC-SA license: all rights on it remain with their owner. Remove it, or
+make sure you may redistribute it, before publishing this repository or the
+compiled firmware.
